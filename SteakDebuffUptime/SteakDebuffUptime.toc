@@ -1,0 +1,4 @@
+## Interface: 30300
+## Title: Steak Debuff Uptime
+## Notes: Track percentage of uptime of your debuffs.
+Core.lua
